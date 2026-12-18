@@ -33,6 +33,8 @@ I am an Assistant Professor in the [Department of Industrial and Systems Enginee
 
 ## Research Interest
 
+I develop statistical methods for controllable generation and output integrity in generative models, and for sequential inference in complex engineering and AI systems. My current work spans three areas.
+
 - **Generative AI and optimization:** diffusion models, large language models, transfer learning, differential privacy, and adversarial robustness.
 - **Statistical Inference:** time series analysis, sequential hypothesis testing and change detection.
 - **Applications:** healthcare, including wearable sensors and electronic health record data; spatio-temporal data analysis; community detection; and manufacturing quality control.
